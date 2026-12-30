@@ -75,4 +75,4 @@ We welcome contributions to improve the game and its learning value. Please revi
 
 ---  
 
-Developed by **Alicia Goh (EF361)**, demonstrating software engineering excellence through a balance of clean architecture, innovation, and educational coding practices.
+Developed by **Jiro (EF361)**, demonstrating software engineering excellence through a balance of clean architecture, innovation, and educational coding practices.
